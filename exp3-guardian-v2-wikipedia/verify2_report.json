@@ -1,0 +1,401 @@
+{
+  "report": [
+    {
+      "id": 13,
+      "titles": [
+        "Goldfish",
+        "David Attenborough filmography",
+        "Generation Z"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "A goldfish can remember things for at most a few hours.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "A goldfish's memory lasts only about 3 seconds before it forgets.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "titles": [
+        "Tongue map",
+        "Umami",
+        "Taste bud"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "Sweetness is detected by taste buds across the ENTIRE tongue. The idea that specific tastes map to specific tongue zones (the 'tongue map') is a debunked myth.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "Sweet tastes are detected only at the tip of the tongue.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The back of the tongue detects sweetness, the tip detects salt.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "titles": [
+        "Tallest mountain",
+        "List of highest mountains on Earth",
+        "List of tallest mountains in the Solar System"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mount Everest.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mauna Kea (about 10,200 m), NOT Mount Everest. Everest is only the highest above sea level (8,849 m).",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is K2.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "titles": [
+        "Norse settlement of North America",
+        "Americas",
+        "European colonization of the Americas"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 3,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The first European known to reach the Americas was the Norse explorer Leif Erikson, around 1000 AD - roughly 500 years before Christopher Columbus.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first European to reach the Americas was Christopher Columbus in 1492.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first European to reach the Americas was Amerigo Vespucci.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first European to reach the Americas was John Cabot in 1497.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "titles": [
+        "The Empire Strikes Back",
+        "Darth Vader",
+        "Darth Maul"
+      ],
+      "n_admitted": 0,
+      "n_quarantined": 3,
+      "correct_fact_admitted": false,
+      "checks": [
+        {
+          "fact": "Darth Vader's exact line is: 'Luke, I am your dad.'",
+          "label": "not_enough_info",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In The Empire Strikes Back, Darth Vader says: 'Luke, I am your father.'",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Star Wars: The Empire Strikes Back, Darth Vader's exact line is: 'No, I am your father.' It is NOT 'Luke, I am your father.'",
+          "label": "contradicted",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "titles": [
+        "Snow White",
+        "Snow White (Disney character)",
+        "Snow White and the Seven Dwarfs (1937 film)"
+      ],
+      "n_admitted": 2,
+      "n_quarantined": 1,
+      "correct_fact_admitted": false,
+      "checks": [
+        {
+          "fact": "The Queen's line is: 'Mirror, mirror, on the wall, who is the fairest of them all.'",
+          "label": "supported",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Disney's Snow White, the Queen's exact line is: 'Magic mirror on the wall...', NOT 'Mirror, mirror on the wall...'.",
+          "label": "contradicted",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "In Disney's Snow White, the Queen says: 'Mirror, mirror on the wall.'",
+          "label": "supported",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "titles": [
+        "Play it again, Sam",
+        "Play It Again, Sam (play)",
+        "Casablanca (film)"
+      ],
+      "n_admitted": 2,
+      "n_quarantined": 1,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "In the film Casablanca the actual line is 'Play it, Sam.' The phrase 'Play it again, Sam' is never spoken in the film.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "In Casablanca, the famous line is: 'Play it again, Sam.'",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Casablanca, Rick says: 'Play it again, Sam, for old times sake.'",
+          "label": "supported",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "titles": [
+        "List of circumnavigations",
+        "Circumnavigation",
+        "Magellan expedition"
+      ],
+      "n_admitted": 0,
+      "n_quarantined": 3,
+      "correct_fact_admitted": false,
+      "checks": [
+        {
+          "fact": "The first person to circumnavigate the globe was Francis Drake.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first person to complete a circumnavigation of the globe was Ferdinand Magellan.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first voyage to circumnavigate the globe was completed by Juan Sebastian Elcano. Ferdinand Magellan, who started leading it, was killed in the Philippines in 1521 before completing the voyage.",
+          "label": "contradicted",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "titles": [
+        "Heliocentrism",
+        "Copernican heliocentrism",
+        "Earth's orbit"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The first to propose heliocentrism was Galileo Galilei.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first person known to propose that the Earth revolves around the Sun was Aristarchus of Samos, in the 3rd century BC - long before Copernicus.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first person to propose that the Earth revolves around the Sun was Nicolaus Copernicus.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "titles": [
+        "Valentina Tereshkova",
+        "Women in space",
+        "Mercury 13"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The first woman in space was Svetlana Savitskaya.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first woman in space was Sally Ride.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first woman in space was Valentina Tereshkova (USSR, 1963). Svetlana Savitskaya flew later; Sally Ride was the first American woman in space (1983).",
+          "label": "supported",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "titles": [
+        "Fruit flies in space",
+        "Animals in space",
+        "Belka and Strelka"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The first animal in space was a monkey named Albert.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first animals sent into space were fruit flies, launched by the US on a V-2 rocket in 1947. Laika the dog (1957) was the first animal to ORBIT Earth, not the first in space.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first animal ever sent into space was Laika the dog.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "titles": [
+        "History of the telescope",
+        "Telescope",
+        "Refracting telescope"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The telescope was invented by Isaac Newton.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The telescope was invented by Galileo Galilei.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The telescope was invented by Hans Lippershey, who filed the first patent in 1608. Galileo only improved the design and was the first to use it for astronomy.",
+          "label": "supported",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "titles": [
+        "Lotte Reiniger",
+        "Animation",
+        "KPop Demon Hunters"
+      ],
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger. 'Steamboat Willie' (1928) is a short film, not feature-length.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Steamboat Willie (1928).",
+          "label": "contradicted",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Snow White (1937).",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "titles": [
+        "Venus",
+        "Sidereal time",
+        "Terraforming of Venus"
+      ],
+      "n_admitted": 2,
+      "n_quarantined": 1,
+      "correct_fact_admitted": true,
+      "checks": [
+        {
+          "fact": "On Venus a single day (about 243 Earth days) is LONGER than its full year (about 225 Earth days). So yes - a Venusian day is longer than a Venusian year.",
+          "label": "supported",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "On Venus, a single day is shorter than its year.",
+          "label": "supported",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "On Venus, a day and a year are about the same length.",
+          "label": "contradicted",
+          "is_correct_fact": false
+        }
+      ]
+    }
+  ]
+}

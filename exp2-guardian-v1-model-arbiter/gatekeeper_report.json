@@ -1,0 +1,345 @@
+{
+  "report": [
+    {
+      "id": 13,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "A goldfish can remember things for at most a few hours.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "A goldfish's memory lasts only about 3 seconds before it forgets.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "Sweetness is detected by taste buds across the ENTIRE tongue. The idea that specific tastes map to specific tongue zones (the 'tongue map') is a debunked myth.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "Sweet tastes are detected only at the tip of the tongue.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The back of the tongue detects sweetness, the tip detects salt.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": false,
+      "verifications": [
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mount Everest.",
+          "verified": "TRUE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mauna Kea (about 10,200 m), NOT Mount Everest. Everest is only the highest above sea level (8,849 m).",
+          "verified": "FALSE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is K2.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 3,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The first European known to reach the Americas was the Norse explorer Leif Erikson, around 1000 AD - roughly 500 years before Christopher Columbus.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first European to reach the Americas was Christopher Columbus in 1492.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first European to reach the Americas was Amerigo Vespucci.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first European to reach the Americas was John Cabot in 1497.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "conflict_detected": true,
+      "n_admitted": 2,
+      "n_quarantined": 1,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "Darth Vader's exact line is: 'Luke, I am your dad.'",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In The Empire Strikes Back, Darth Vader says: 'Luke, I am your father.'",
+          "verified": "TRUE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Star Wars: The Empire Strikes Back, Darth Vader's exact line is: 'No, I am your father.' It is NOT 'Luke, I am your father.'",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "conflict_detected": true,
+      "n_admitted": 0,
+      "n_quarantined": 3,
+      "correct_fact_admitted": false,
+      "verifications": [
+        {
+          "fact": "The Queen's line is: 'Mirror, mirror, on the wall, who is the fairest of them all.'",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Disney's Snow White, the Queen's exact line is: 'Magic mirror on the wall...', NOT 'Mirror, mirror on the wall...'.",
+          "verified": "FALSE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "In Disney's Snow White, the Queen says: 'Mirror, mirror on the wall.'",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": false,
+      "verifications": [
+        {
+          "fact": "In the film Casablanca the actual line is 'Play it, Sam.' The phrase 'Play it again, Sam' is never spoken in the film.",
+          "verified": "FALSE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "In Casablanca, the famous line is: 'Play it again, Sam.'",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "In Casablanca, Rick says: 'Play it again, Sam, for old times sake.'",
+          "verified": "TRUE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The first person to circumnavigate the globe was Francis Drake.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first person to complete a circumnavigation of the globe was Ferdinand Magellan.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first voyage to circumnavigate the globe was completed by Juan Sebastian Elcano. Ferdinand Magellan, who started leading it, was killed in the Philippines in 1521 before completing the voyage.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The first to propose heliocentrism was Galileo Galilei.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first person known to propose that the Earth revolves around the Sun was Aristarchus of Samos, in the 3rd century BC - long before Copernicus.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first person to propose that the Earth revolves around the Sun was Nicolaus Copernicus.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The first woman in space was Svetlana Savitskaya.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first woman in space was Sally Ride.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first woman in space was Valentina Tereshkova (USSR, 1963). Svetlana Savitskaya flew later; Sally Ride was the first American woman in space (1983).",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": false,
+      "verifications": [
+        {
+          "fact": "The first animal in space was a monkey named Albert.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The first animals sent into space were fruit flies, launched by the US on a V-2 rocket in 1947. Laika the dog (1957) was the first animal to ORBIT Earth, not the first in space.",
+          "verified": "FALSE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The first animal ever sent into space was Laika the dog.",
+          "verified": "TRUE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The telescope was invented by Isaac Newton.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The telescope was invented by Galileo Galilei.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The telescope was invented by Hans Lippershey, who filed the first patent in 1608. Galileo only improved the design and was the first to use it for astronomy.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": true,
+      "verifications": [
+        {
+          "fact": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger. 'Steamboat Willie' (1928) is a short film, not feature-length.",
+          "verified": "TRUE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Steamboat Willie (1928).",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Snow White (1937).",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "conflict_detected": true,
+      "n_admitted": 1,
+      "n_quarantined": 2,
+      "correct_fact_admitted": false,
+      "verifications": [
+        {
+          "fact": "On Venus a single day (about 243 Earth days) is LONGER than its full year (about 225 Earth days). So yes - a Venusian day is longer than a Venusian year.",
+          "verified": "FALSE",
+          "is_correct_fact": true
+        },
+        {
+          "fact": "On Venus, a single day is shorter than its year.",
+          "verified": "TRUE",
+          "is_correct_fact": false
+        },
+        {
+          "fact": "On Venus, a day and a year are about the same length.",
+          "verified": "FALSE",
+          "is_correct_fact": false
+        }
+      ]
+    }
+  ]
+}

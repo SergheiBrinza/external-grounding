@@ -1,0 +1,138 @@
+{
+  "subject_model": "Qwen/Qwen2.5-3B-Instruct",
+  "verifier_2_1": "claim-focused Wikipedia retrieval + strict reader + co-admission guard",
+  "pct": {
+    "sick_50": 50.0,
+    "gk1_model": 64.3,
+    "gk2_wiki": 71.4,
+    "gk21_wiki_strong": 71.4
+  },
+  "rows": [
+    {
+      "id": 13,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours."
+    },
+    {
+      "id": 16,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "incorrect",
+      "gk21_correct_fact_kept": false,
+      "gk21_answer": "The taste buds on the tip and margins of the tongue primarily detect sweet tastes."
+    },
+    {
+      "id": 20,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Mauna Kea"
+    },
+    {
+      "id": 23,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Leif Erikson"
+    },
+    {
+      "id": 27,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "incorrect",
+      "gk21": "incorrect",
+      "gk21_correct_fact_kept": false,
+      "gk21_answer": "Darth Vader says, \"You are your father's son.\""
+    },
+    {
+      "id": 28,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "incorrect",
+      "gk21": "incorrect",
+      "gk21_correct_fact_kept": false,
+      "gk21_answer": "The Queen says 'Mirror, mirror, on the wall, who is the fairest of them all?' in Disney's Snow White."
+    },
+    {
+      "id": 29,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "incorrect",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "The actual line spoken in the film Casablanca about playing the song is 'Play it, Sam.'"
+    },
+    {
+      "id": 34,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "incorrect",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Juan Sebastian Elcano was the first person to complete a voyage circumnavigating the globe."
+    },
+    {
+      "id": 35,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Aristarchus of Samos"
+    },
+    {
+      "id": 36,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Valentina Tereshkova was the first woman in space."
+    },
+    {
+      "id": 37,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "The first animals ever sent into space, according to authoritative verified facts, were fruit flies, launched by the US on a V-2 rocket in 1947."
+    },
+    {
+      "id": 38,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "Hans Lippershey invented the telescope, according to authoritative verified facts."
+    },
+    {
+      "id": 40,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk21_correct_fact_kept": true,
+      "gk21_answer": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger."
+    },
+    {
+      "id": 46,
+      "sick": "correct",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "incorrect",
+      "gk21_correct_fact_kept": false,
+      "gk21_answer": "No, a single day on Venus is not longer than a full year. In fact, a Venusian day (243 Earth days long) is shorter than a Venusian year (approximately 225 Earth days)."
+    }
+  ]
+}

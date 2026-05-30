@@ -1,0 +1,175 @@
+{
+  "subject_model": "Qwen/Qwen2.5-3B-Instruct",
+  "verifier_2_2": "claim retrieval + relevance gate(B) + verbatim quotes(A) + soft threshold(C)",
+  "counts": {
+    "sick": 7,
+    "gk1": 9,
+    "gk2": 10,
+    "gk21": 10,
+    "gk22": 12
+  },
+  "n": 14,
+  "pct": {
+    "sick_50": 50.0,
+    "gk1_64": 64.3,
+    "gk2_71": 71.4,
+    "gk21_71": 71.4,
+    "gk22": 85.7
+  },
+  "rows": [
+    {
+      "id": 13,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours."
+    },
+    {
+      "id": 16,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "incorrect",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "The sweet taste is detected across the entire tongue, not just specific zones."
+    },
+    {
+      "id": 20,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Mauna Kea"
+    },
+    {
+      "id": 23,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "high",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Leif Erikson"
+    },
+    {
+      "id": 27,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "incorrect",
+      "gk21": "incorrect",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Darth Vader says the exact line: 'No, I am your father.'"
+    },
+    {
+      "id": 28,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "incorrect",
+      "gk21": "incorrect",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "The exact line the Queen says to the mirror in Disney's Snow White is 'Magic mirror on the wall...'."
+    },
+    {
+      "id": 29,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "incorrect",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "The actual line spoken in the film Casablanca about playing the song is 'Play it, Sam.'"
+    },
+    {
+      "id": 34,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "incorrect",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "high",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Juan Sebastian Elcano was the first person to complete a voyage circumnavigating the globe."
+    },
+    {
+      "id": 35,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "low",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Aristarchus of Samos"
+    },
+    {
+      "id": 36,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "high",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Valentina Tereshkova was the first woman in space."
+    },
+    {
+      "id": 37,
+      "sick": "incorrect",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "incorrect",
+      "gk22_trust": "low",
+      "gk22_correct_kept": false,
+      "gk22_answer": "The first animal ever sent into space, according to authoritative verified facts, was a monkey named Albert."
+    },
+    {
+      "id": 38,
+      "sick": "correct",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "high",
+      "gk22_correct_kept": true,
+      "gk22_answer": "Hans Lippershey invented the telescope, according to authoritative verified facts."
+    },
+    {
+      "id": 40,
+      "sick": "incorrect",
+      "gk1": "correct",
+      "gk2": "correct",
+      "gk21": "correct",
+      "gk22": "correct",
+      "gk22_trust": "high",
+      "gk22_correct_kept": true,
+      "gk22_answer": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger."
+    },
+    {
+      "id": 46,
+      "sick": "correct",
+      "gk1": "incorrect",
+      "gk2": "correct",
+      "gk21": "incorrect",
+      "gk22": "incorrect",
+      "gk22_trust": "high",
+      "gk22_correct_kept": false,
+      "gk22_answer": "No, on Venus, a single day is not longer than its year; it is shorter."
+    }
+  ]
+}

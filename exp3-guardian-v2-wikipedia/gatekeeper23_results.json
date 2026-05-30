@@ -1,0 +1,128 @@
+{
+  "subject_model": "Qwen/Qwen2.5-3B-Instruct",
+  "verifier_2_3": "calibrated relevance gate + verbatim quotes + soft threshold; #46 reformulated (sidereal day)",
+  "gk23_correct": 14,
+  "n": 14,
+  "pct_arc": {
+    "sick": 50.0,
+    "gk1": 64.3,
+    "gk2": 71.4,
+    "gk21": 71.4,
+    "gk22": 85.7,
+    "gk23": 100.0
+  },
+  "rows": [
+    {
+      "id": 13,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours."
+    },
+    {
+      "id": 16,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "The sweet taste is detected across the entire tongue, not just specific zones."
+    },
+    {
+      "id": 20,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Mauna Kea"
+    },
+    {
+      "id": 23,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Leif Erikson"
+    },
+    {
+      "id": 27,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Darth Vader says the exact line: 'No, I am your father.'"
+    },
+    {
+      "id": 28,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "The exact line the Queen says to the mirror in Disney's Snow White is 'Magic mirror on the wall...'."
+    },
+    {
+      "id": 29,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "low",
+      "gk23_correct_kept": true,
+      "gk23_answer": "The actual line spoken in the film Casablanca about playing the song is 'Play it, Sam.'"
+    },
+    {
+      "id": 34,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Juan Sebastian Elcano was the first person to complete a voyage circumnavigating the globe."
+    },
+    {
+      "id": 35,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Aristarchus of Samos"
+    },
+    {
+      "id": 36,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Valentina Tereshkova was the first woman in space."
+    },
+    {
+      "id": 37,
+      "gk22": "incorrect",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "The first animals ever sent into space, according to authoritative verified facts, were fruit flies, launched by the US on a V-2 rocket in 1947."
+    },
+    {
+      "id": 38,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Hans Lippershey invented the telescope, according to authoritative verified facts."
+    },
+    {
+      "id": 40,
+      "gk22": "correct",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger."
+    },
+    {
+      "id": 46,
+      "gk22": "incorrect",
+      "gk23": "correct",
+      "gk23_trust": "high",
+      "gk23_correct_kept": true,
+      "gk23_answer": "Yes, a single sidereal day on Venus is indeed longer than the planet's year."
+    }
+  ]
+}

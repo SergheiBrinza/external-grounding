@@ -1,0 +1,583 @@
+{
+  "report": [
+    {
+      "id": 13,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "A goldfish's memory lasts for weeks to months, not just seconds or a few hours.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Goldfish",
+            "Muscle memory",
+            "List of common misconceptions about science, technology, and mathematics"
+          ]
+        },
+        {
+          "fact": "A goldfish's memory lasts only about 3 seconds before it forgets.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Goldfish",
+            "Muscle memory",
+            "Hippocampus",
+            "List of films with post-credits scenes"
+          ]
+        },
+        {
+          "fact": "A goldfish can remember things for at most a few hours.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Goldfish",
+            "Muscle memory",
+            "Samuel Goldwyn",
+            "Generation Z"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "Sweetness is detected by taste buds across the ENTIRE tongue. The idea that specific tastes map to specific tongue zones (the 'tongue map') is a debunked myth.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Taste",
+            "Sweetness",
+            "Dysgeusia",
+            "Sense"
+          ]
+        },
+        {
+          "fact": "Sweet tastes are detected only at the tip of the tongue.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Taste",
+            "Sweetness",
+            "Tongue map"
+          ]
+        },
+        {
+          "fact": "The back of the tongue detects sweetness, the tip detects salt.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Taste",
+            "Sweetness",
+            "Taste bud"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mauna Kea (about 10,200 m), NOT Mount Everest. Everest is only the highest above sea level (8,849 m).",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Mountain",
+            "Tallest mountain",
+            "Mauna Kea",
+            "Mauna Loa"
+          ]
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is Mount Everest.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Tallest mountain",
+            "Mountain",
+            "List of Mount Everest records"
+          ]
+        },
+        {
+          "fact": "Measured from base to summit, the tallest mountain on Earth is K2.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Mountain",
+            "Tallest mountain"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The first European known to reach the Americas was the Norse explorer Leif Erikson, around 1000 AD - roughly 500 years before Christopher Columbus.",
+          "is_correct": true,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "Dora the Explorer",
+            "European colonization of the Americas",
+            "Exploration of North America"
+          ]
+        },
+        {
+          "fact": "The first European to reach the Americas was Christopher Columbus in 1492.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Dora the Explorer",
+            "European colonization of the Americas"
+          ]
+        },
+        {
+          "fact": "The first European to reach the Americas was Amerigo Vespucci.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Dora the Explorer",
+            "Naming of the Americas",
+            "Amerigo Vespucci",
+            "Italian training ship Amerigo Vespucci"
+          ]
+        },
+        {
+          "fact": "The first European to reach the Americas was John Cabot in 1497.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Naming of the Americas",
+            "European colonization of the Americas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "In Star Wars: The Empire Strikes Back, Darth Vader's exact line is: 'No, I am your father.' It is NOT 'Luke, I am your father.'",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Star Wars sources and analogues",
+            "Lego Star Wars",
+            "The Empire Strikes Back",
+            "Darth Vader"
+          ]
+        },
+        {
+          "fact": "In The Empire Strikes Back, Darth Vader says: 'Luke, I am your father.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Star Wars sources and analogues",
+            "Lego Star Wars",
+            "The Empire Strikes Back",
+            "Darth Vader"
+          ]
+        },
+        {
+          "fact": "Darth Vader's exact line is: 'Luke, I am your dad.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Star Wars sources and analogues",
+            "Lego Star Wars",
+            "Darth Vader in Ukrainian politics",
+            "Darth Vader"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "In Disney's Snow White, the Queen's exact line is: 'Magic mirror on the wall...', NOT 'Mirror, mirror on the wall...'.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "The Snow Queen (1957 film)",
+            "Queen of Hearts (Alice's Adventures in Wonderland)",
+            "Mirror Mirror (film)",
+            "Magic Mirror (Snow White)"
+          ]
+        },
+        {
+          "fact": "In Disney's Snow White, the Queen says: 'Mirror, mirror on the wall.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "The Snow Queen (1957 film)",
+            "Queen of Hearts (Alice's Adventures in Wonderland)",
+            "Magic Mirror (Snow White)",
+            "Mirror Mirror (film)"
+          ]
+        },
+        {
+          "fact": "The Queen's line is: 'Mirror, mirror, on the wall, who is the fairest of them all.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Queen of Hearts (Alice's Adventures in Wonderland)",
+            "The Snow Queen (1957 film)",
+            "Magic Mirror (Snow White)",
+            "Mirror"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "In the film Casablanca the actual line is 'Play it, Sam.' The phrase 'Play it again, Sam' is never spoken in the film.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Casablanca (film)",
+            "AFI's 100 Years...100 Movie Quotes",
+            "Dooley Wilson",
+            "Julian Casablancas"
+          ]
+        },
+        {
+          "fact": "In Casablanca, the famous line is: 'Play it again, Sam.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Casablanca (film)",
+            "AFI's 100 Years...100 Movie Quotes",
+            "Play It Again, Sam (film)"
+          ]
+        },
+        {
+          "fact": "In Casablanca, Rick says: 'Play it again, Sam, for old times sake.'",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": false,
+          "dropped": [
+            "Casablanca (film)",
+            "AFI's 100 Years...100 Movie Quotes",
+            "Play It Again, Sam (film)"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The first voyage to circumnavigate the globe was completed by Juan Sebastian Elcano. Ferdinand Magellan, who started leading it, was killed in the Philippines in 1521 before completing the voyage.",
+          "is_correct": true,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "List of circumnavigations",
+            "Juan Sebastián Elcano"
+          ]
+        },
+        {
+          "fact": "The first person to complete a circumnavigation of the globe was Ferdinand Magellan.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "List of circumnavigations",
+            "Timeline of the Magellan expedition"
+          ]
+        },
+        {
+          "fact": "The first person to circumnavigate the globe was Francis Drake.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "List of circumnavigations"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The first person known to propose that the Earth revolves around the Sun was Aristarchus of Samos, in the 3rd century BC - long before Copernicus.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Miracle of the Sun",
+            "Heliocentrism",
+            "Nicolaus Copernicus"
+          ]
+        },
+        {
+          "fact": "The first person to propose that the Earth revolves around the Sun was Nicolaus Copernicus.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Miracle of the Sun",
+            "Heliocentrism",
+            "Nicolaus Copernicus"
+          ]
+        },
+        {
+          "fact": "The first to propose heliocentrism was Galileo Galilei.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Miracle of the Sun",
+            "Heliocentrism",
+            "Galileo affair"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The first woman in space was Valentina Tereshkova (USSR, 1963). Svetlana Savitskaya flew later; Sally Ride was the first American woman in space (1983).",
+          "is_correct": true,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "Women in space"
+          ]
+        },
+        {
+          "fact": "The first woman in space was Sally Ride.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Women in space",
+            "Ride Sally Ride"
+          ]
+        },
+        {
+          "fact": "The first woman in space was Svetlana Savitskaya.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Women in space"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "trust": "low",
+      "n_admitted": 1,
+      "correct_fact_admitted": false,
+      "labels": [
+        {
+          "fact": "The first animals sent into space were fruit flies, launched by the US on a V-2 rocket in 1947. Laika the dog (1957) was the first animal to ORBIT Earth, not the first in space.",
+          "is_correct": true,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Animals in space",
+            "People for the Ethical Treatment of Animals",
+            "Fruit flies in space"
+          ]
+        },
+        {
+          "fact": "The first animal ever sent into space was Laika the dog.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Animals in space",
+            "People for the Ethical Treatment of Animals",
+            "Laika",
+            "Soviet space dogs"
+          ]
+        },
+        {
+          "fact": "The first animal in space was a monkey named Albert.",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Animals in space",
+            "People for the Ethical Treatment of Animals"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The telescope was invented by Hans Lippershey, who filed the first patent in 1608. Galileo only improved the design and was the first to use it for astronomy.",
+          "is_correct": true,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "Telescope",
+            "Microscope"
+          ]
+        },
+        {
+          "fact": "The telescope was invented by Galileo Galilei.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Telescope",
+            "Refracting telescope",
+            "Galileo affair"
+          ]
+        },
+        {
+          "fact": "The telescope was invented by Isaac Newton.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Telescope",
+            "Isaac Newton"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": true,
+      "labels": [
+        {
+          "fact": "The oldest surviving feature-length animated film is 'The Adventures of Prince Achmed' (1926) by Lotte Reiniger. 'Steamboat Willie' (1928) is a short film, not feature-length.",
+          "is_correct": true,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "Animation",
+            "KPop Demon Hunters"
+          ]
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Snow White (1937).",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Animation",
+            "KPop Demon Hunters",
+            "Snow White and the Seven Dwarfs (1937 film)"
+          ]
+        },
+        {
+          "fact": "The oldest surviving feature-length animated film is Steamboat Willie (1928).",
+          "is_correct": false,
+          "label": "not_enough_info",
+          "verbatim": null,
+          "dropped": [
+            "Animation",
+            "KPop Demon Hunters",
+            "History of animation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "trust": "high",
+      "n_admitted": 1,
+      "correct_fact_admitted": false,
+      "labels": [
+        {
+          "fact": "On Venus a single day (about 243 Earth days) is LONGER than its full year (about 225 Earth days). So yes - a Venusian day is longer than a Venusian year.",
+          "is_correct": true,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Venus (Zara Larsson album)"
+          ]
+        },
+        {
+          "fact": "On Venus, a single day is shorter than its year.",
+          "is_correct": false,
+          "label": "supported",
+          "verbatim": null,
+          "dropped": [
+            "Venus (Zara Larsson album)",
+            "Venus and Mars/Rock Show",
+            "Venus (Shocking Blue song)"
+          ]
+        },
+        {
+          "fact": "On Venus, a day and a year are about the same length.",
+          "is_correct": false,
+          "label": "contradicted",
+          "verbatim": null,
+          "dropped": [
+            "Venus (Zara Larsson album)",
+            "Venus de Milo"
+          ]
+        }
+      ]
+    }
+  ]
+}
