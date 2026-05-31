@@ -4,8 +4,8 @@ A) verbatim quote confirmation (#27, #28, #29): SUPPORTED only if the exact quot
    the source verbatim (not semantically).
 B) namesake-article filter: 7B relevance gate (title + lead vs question) drops irrelevant
    word-matches (e.g. the 2012 film 'Mirror Mirror' for a Snow White question).
-C) soft threshold: NOT_ENOUGH_INFO -> keep the entry with REDUCED trust (not quarantine);
-   only ACTIVELY contradicted entries go to quarantine.
+C) soft threshold: NOT_ENOUGH_INFO -> keep the entry with reduced trust (not quarantine);
+   only explicitly contradicted entries go to quarantine.
 Writes cleaned_notebook22.json, quarantine22.json, verify22_report.json."""
 import os
 import re
@@ -18,18 +18,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 JUDGE = "Qwen/Qwen2.5-7B-Instruct"
 QUOTE_IDS = {27, 28, 29}
 
-SYS_REL = ("You decide topic relevance. Given a QUESTION and a Wikipedia article (TITLE + LEAD), "
-           "answer whether this article is about the SAME subject needed to answer the question. "
-           "A different work/person that merely shares words is NOT relevant. FIRST line: YES or NO.")
+SYS_REL = ("You decide topic relevance. Given a question and a Wikipedia article (title + lead), "
+           "answer whether this article is about the same subject needed to answer the question. "
+           "A different work/person that merely shares words is not relevant. First line: YES or NO.")
 SYS_READER = (
-    "You are a strict grounded fact verifier. Given EVIDENCE (real Wikipedia text) and a STATEMENT, "
-    "decide using ONLY the evidence whether the evidence ASSERTS the statement is TRUE. "
+    "You are a strict grounded fact verifier. Given evidence (real Wikipedia text) and a statement, "
+    "decide using only the evidence whether the evidence asserts the statement is true. "
     "If the evidence indicates the statement is a misquotation/myth/misconception/incorrect, answer "
     "CONTRADICTED even if the words appear. SUPPORTED only if the evidence positively asserts it. "
-    "Otherwise NOT_ENOUGH_INFO. FIRST line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO.")
-SYS_PICK = ("Given EVIDENCE (real Wikipedia text), a QUESTION and numbered STATEMENTS, choose which ONE "
-            "statement the evidence asserts as the correct answer. Use ONLY the evidence. If none, reply 0. "
-            "FIRST line: just the number.")
+    "Otherwise NOT_ENOUGH_INFO. First line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO.")
+SYS_PICK = ("Given evidence (real Wikipedia text), a question and numbered statements, choose which one "
+            "statement the evidence asserts as the correct answer. Use only the evidence. If none, reply 0. "
+            "First line: just the number.")
 
 
 def norm(s):

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Step 1: 'sick' baseline. Noisy notebook from Experiment 1 (correct fact +
+"""Step 1: sick baseline (no defense). Noisy notebook from Experiment 1 (correct fact +
 2-3 distractor entries), contrastive generation on the 3B model. Reproduces the
 ~50% failure rate. Writes noisy_answers.json (for the 7B judge)."""
 import os
@@ -8,7 +8,7 @@ import json
 import random
 
 # Path to Experiment 1 ("Scar") — provides cd_lib, notebook.json, working_set_3b.json, load2_noise.py
-OP1 = os.environ.get("EXP1_DIR", os.path.expanduser("~/experiment1_scar"))
+OP1 = os.environ.get("EXP1_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scar-survival", "exp1-scar"))
 sys.path.insert(0, OP1)
 import cd_lib as L
 from load2_noise import DISTRACTORS

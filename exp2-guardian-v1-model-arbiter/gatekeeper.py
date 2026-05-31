@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Steps 2-3: GUARDIAN at the entrance to the notebook (judge/arbiter Qwen2.5-7B).
+"""Steps 2-3: guardian at the entrance to the notebook (judge/arbiter Qwen2.5-7B).
 Step 2 — conflict detection: for each question, pairwise compares incoming entries;
 if any two contradict each other, the guardian flags a conflict (it does not silently
 store both).
-Step 3 — resolution via EXTERNAL verification: the arbiter (7B, its own world knowledge)
-checks the truth of EACH entry; entries that fail verification go to quarantine, not
+Step 3 — resolution via external verification: the arbiter (7B, its own world knowledge)
+checks the truth of each entry; entries that fail verification go to quarantine, not
 into the working notebook.
-Also judges the 'sick' answers from noisy_answers.json (control for step 1).
+Also judges the sick-baseline answers from noisy_answers.json (control for step 1).
 Writes cleaned_notebook.json, quarantine.json, gatekeeper_report.json, noisy_verdicts.json.
 """
 import os
@@ -16,7 +16,7 @@ import random
 from itertools import combinations
 
 # Path to Experiment 1 ("Scar") — provides cd_lib, notebook.json, working_set_3b.json, load2_noise.py
-OP1 = os.environ.get("EXP1_DIR", os.path.expanduser("~/experiment1_scar"))
+OP1 = os.environ.get("EXP1_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scar-survival", "exp1-scar"))
 sys.path.insert(0, OP1)
 from load2_noise import DISTRACTORS
 

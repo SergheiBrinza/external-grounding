@@ -10,7 +10,7 @@ import urllib.parse
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = "scar-experiment/2.0 (research; contact aigptprofi@gmail.com)"
+UA = "second-loop-research/2.0 (https://github.com/SergheiBrinza/external-grounding)"
 API = "https://en.wikipedia.org/w/api.php"
 
 # Topic queries (by question topic, not by the answer)

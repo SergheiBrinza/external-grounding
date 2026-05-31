@@ -25,6 +25,49 @@ A few notes on what the result does and does not say.
 * A real external source (Wikipedia) lifts the ceiling but introduces a different problem: retrieval precision/recall. v2.1 shows that uniformly tightening retrieval helps some cases and breaks others. The gain comes from targeted operating-point fixes (v2.2 and v2.3), not from "stronger retrieval" in general.
 * One of our own traps (#46, "is a day on Venus longer than its year?") turned out to be ambiguous between sidereal and solar day. The external source kept supporting both readings because both are true. We reformulated the question rather than discard the data point. The episode is itself informative: a real external source can audit the test set, not just the model.
 
+## Setup
+
+This repo is not self-contained. All scripts in `exp2/` and `exp3/` import from
+the companion repository **scar-survival** (Repo 1 of the series). Without it
+they fail at `ImportError: cd_lib` on the first line of every script.
+
+Place the two repos side by side:
+
+```
+your-workspace/
+├── scar-survival/            # clone of Repo 1
+│   └── exp1-scar/
+│       ├── cd_lib.py             # contrastive decoding library
+│       ├── notebook.json         # 14 working trap-facts
+│       ├── working_set_3b.json
+│       └── load2_noise.py        # DISTRACTORS used by exp2 and exp3
+└── external-grounding/       # this repo
+    ├── exp2-guardian-v1-model-arbiter/
+    └── exp3-guardian-v2-wikipedia/
+```
+
+Then:
+
+```bash
+# (a) clone Repo 1 next to this one
+git clone https://github.com/SergheiBrinza/scar-survival.git ../scar-survival
+
+# (b) point the scripts at it (and at exp2 for exp3 cross-references)
+export EXP1_DIR="$(pwd)/../scar-survival/exp1-scar"
+export EXP2_DIR="$(pwd)/exp2-guardian-v1-model-arbiter"
+
+# (c) install pinned deps
+pip install -r requirements.txt
+
+# (d) fetch the two models — see DATA.md for full instructions
+hf download Qwen/Qwen2.5-3B-Instruct
+hf download Qwen/Qwen2.5-7B-Instruct
+```
+
+`EXP1_DIR` is read by every script in `exp2/` and `exp3/`. `EXP2_DIR` is read
+by the `judge_synth*.py` aggregators in `exp3/` to embed v1.0 numbers into the
+final arc.
+
 ## How to reproduce
 
 Each subfolder has a README and a self-contained script chain. Quickstart for the final guardian (v2.3 → 100%):

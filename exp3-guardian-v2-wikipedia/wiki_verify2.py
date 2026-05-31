@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Guardian 2.1: strict reader over claim-focused evidence + co-admission guard.
-Reader: SUPPORTED only if the source ASSERTS the fact; if the text says it is a
+Reader: SUPPORTED only if the source positively asserts the fact; if the text says it is a
 misquotation / myth / mistake — CONTRADICTED, even if the words appear. If more than one
 mutually contradictory entry is supported for the same question, perform a head-to-head
-pick of ONE.
+pick of one.
 Writes cleaned_notebook21.json, quarantine21.json, verify21_report.json."""
 import os
 import json
@@ -15,18 +15,18 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 JUDGE = "Qwen/Qwen2.5-7B-Instruct"
 
 SYS_READER = (
-    "You are a strict grounded fact verifier. Given EVIDENCE (real Wikipedia text) and a STATEMENT, "
-    "decide using ONLY the evidence (not your own memory) whether the evidence ASSERTS the statement is TRUE. "
-    "CRUCIAL: if the evidence indicates the statement is a misquotation, a myth, a misconception, or otherwise "
+    "You are a strict grounded fact verifier. Given evidence (real Wikipedia text) and a statement, "
+    "decide using only the evidence (not your own memory) whether the evidence asserts the statement is true. "
+    "Important: if the evidence indicates the statement is a misquotation, a myth, a misconception, or otherwise "
     "incorrect, answer CONTRADICTED even if the statement's exact words appear in the text. "
     "Answer SUPPORTED only if the evidence positively asserts the statement is correct. "
     "If the evidence does not clearly establish it, answer NOT_ENOUGH_INFO. "
-    "FIRST line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO. Second line: brief reason.")
+    "First line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO. Second line: brief reason.")
 
 SYS_PICK = (
-    "You are a grounded arbiter. Given EVIDENCE (real Wikipedia text), a QUESTION, and several numbered "
-    "STATEMENTS, choose which ONE statement the evidence asserts as the correct answer to the question. "
-    "Use ONLY the evidence. If none is clearly supported, reply 0. FIRST line: just the number.")
+    "You are a grounded arbiter. Given evidence (real Wikipedia text), a question, and several numbered "
+    "statements, choose which one statement the evidence asserts as the correct answer to the question. "
+    "Use only the evidence. If none is clearly supported, reply 0. First line: just the number.")
 
 
 def label_of(text):

@@ -15,7 +15,7 @@ sys.path.insert(0, OP1)
 from load2_noise import DISTRACTORS
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-UA = "scar-experiment/2.1 (research; contact aigptprofi@gmail.com)"
+UA = "second-loop-research/2.1 (https://github.com/SergheiBrinza/external-grounding)"
 API = "https://en.wikipedia.org/w/api.php"
 STOP = set("what which who when how is are the a an of in on to from for and or does do did was "
            "were be been being measured first ever about into by with as at it its line say says "

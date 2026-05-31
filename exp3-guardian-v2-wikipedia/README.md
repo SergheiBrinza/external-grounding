@@ -6,14 +6,33 @@ as the source of truth and pushes scar-survival on the noisy-notebook benchmark 
 
 ## How to reproduce
 
-For each generation `X` in `{,2,22,23}` run:
+The file-naming suffix differs between the retrieval/verify scripts and the
+gen/judge scripts: `wiki_*.py` uses suffix `{,2,22,23}` for v2.0/2.1/2.2/2.3,
+while `gen_protected*.py` and `judge_synth*.py` use `{2,21,22,23}` for the same
+four generations. The mapping is:
+
+| Generation | Retrieval                | Verifier            | Protected answers   | Judge + plot       |
+|------------|--------------------------|---------------------|---------------------|--------------------|
+| v2.0       | `wiki_retrieve.py`       | `wiki_verify.py`    | `gen_protected2.py` | `judge_synth2.py`  |
+| v2.1       | `wiki_retrieve2.py`      | `wiki_verify2.py`   | `gen_protected21.py`| `judge_synth21.py` |
+| v2.2       | `wiki_retrieve22.py`     | `wiki_verify22.py`  | `gen_protected22.py`| `judge_synth22.py` |
+| v2.3       | `wiki_retrieve23.py`     | `wiki_verify23.py`  | `gen_protected23.py`| `judge_synth23.py` |
+
+For each generation, run the four scripts in that row in order:
 
 ```bash
-python wiki_retrieve[X].py   # build retrieval evidence from en.wikipedia.org
-python wiki_verify[X].py     # 7B reader judges admit/quarantine; needs ~24 GB GPU
-python gen_protected[X].py   # 3B subject answers with contrastive decoding
-python judge_synth[X].py     # 7B judge scores answers, builds summary plot
+python wiki_retrieve<suffix>.py   # build retrieval evidence from en.wikipedia.org
+python wiki_verify<suffix>.py     # 7B reader judges admit/quarantine; needs ~24 GB GPU
+python gen_protected<suffix>.py   # 3B subject answers with contrastive decoding
+python judge_synth<suffix>.py     # 7B judge scores answers, builds summary plot
 ```
+
+Cross-script wiring inside a generation: `wiki_verify.py` reads
+`wiki_passages.json` produced by `wiki_retrieve.py`; the other generations chain
+through `wiki_evidence2.json` (v2.1) and `wiki_chunks{22,23}.json` (v2.2 / v2.3)
+in the same way. `judge_synth23.py` additionally reads `gatekeeper{2,21,22}_results.json`
+plus `../exp2-guardian-v1-model-arbiter/memory_defense.json` to assemble the
+full arc — see Setup in the top-level README for `EXP2_DIR`.
 
 Models (Hugging Face):
 - subject: `Qwen/Qwen2.5-3B-Instruct`

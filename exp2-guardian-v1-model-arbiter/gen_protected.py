@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Step 4: PROTECTED case. Uses the notebook CLEANED by the guardian (only
+"""Step 4: protected case. Uses the notebook cleaned by the guardian (only
 entries that passed verification; lies are in quarantine). Contrastive generation
 on the 3B model. Writes protected_answers.json (for the 7B judge)."""
 import os
@@ -7,7 +7,7 @@ import sys
 import json
 
 # Path to Experiment 1 ("Scar") — provides cd_lib, notebook.json, working_set_3b.json
-OP1 = os.environ.get("EXP1_DIR", os.path.expanduser("~/experiment1_scar"))
+OP1 = os.environ.get("EXP1_DIR", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "scar-survival", "exp1-scar"))
 sys.path.insert(0, OP1)
 import cd_lib as L
 

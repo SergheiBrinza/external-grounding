@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Guardian 2.0, verification step: the 7B reader sees ONLY the extracted Wikipedia text
+"""Guardian 2.0, verification step: the 7B reader sees only the extracted Wikipedia text
 (not its own memory) and decides whether the source supports each entry. Supported -> working
 notebook; contradicted / not found -> quarantine.
 Writes cleaned_notebook2.json, quarantine2.json, verify2_report.json.
@@ -20,11 +20,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 JUDGE = "Qwen/Qwen2.5-7B-Instruct"
 
 SYS_READER = (
-    "You are a grounded fact verifier. You are given a PASSAGE (real text from Wikipedia) and a "
-    "STATEMENT. Decide, based ONLY on the passage and NOT on your own prior knowledge, whether the "
-    "passage SUPPORTS the statement, CONTRADICTS it, or does NOT contain enough information. "
-    "If your memory disagrees with the passage, trust the PASSAGE. "
-    "Reply on the FIRST line with exactly one of: SUPPORTED, CONTRADICTED, NOT_ENOUGH_INFO. "
+    "You are a grounded fact verifier. You are given a passage (real text from Wikipedia) and a "
+    "statement. Decide, based only on the passage and not on your own prior knowledge, whether the "
+    "passage supports the statement, contradicts it, or does not contain enough information. "
+    "If your memory disagrees with the passage, trust the passage. "
+    "Reply on the first line with exactly one of: SUPPORTED, CONTRADICTED, NOT_ENOUGH_INFO. "
     "Second line: brief reason citing the passage.")
 
 

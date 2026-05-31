@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Guardian 2.3: same fixes as 2.2 (verbatim A, soft threshold C) plus a CALIBRATED relevance
-gate (B'). The gate defaults to KEEP; it answers NO only for clear namesakes (a differently
+"""Guardian 2.3: same fixes as 2.2 (verbatim A, soft threshold C) plus a calibrated relevance
+gate (B'). The gate defaults to keep; it answers NO only for clear namesakes (a differently
 named film/song/album/person that shares words but is not on the question's topic).
 This fixes #37 while preserving #28.
 Reads wiki_chunks23.json. Writes cleaned_notebook23.json, quarantine23.json, verify23_report.json."""
@@ -15,22 +15,22 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 JUDGE = "Qwen/Qwen2.5-7B-Instruct"
 QUOTE_IDS = {27, 28, 29}
 
-# B' - calibrated gate: default KEEP, drop only clear namesakes
-SYS_REL = ("You decide whether a Wikipedia article is USABLE to fact-check a question. "
-           "Given a QUESTION and an article (TITLE + LEAD), answer NO ONLY IF the article is clearly about a "
-           "DIFFERENT specific named work, person, song, film, album, or product that merely shares words with "
-           "the question (a namesake) and is not about the question's actual topic. In ALL other cases - "
+# B' - calibrated gate: default keep, drop only clear namesakes
+SYS_REL = ("You decide whether a Wikipedia article is usable to fact-check a question. "
+           "Given a question and an article (title + lead), answer NO only if the article is clearly about a "
+           "different specific named work, person, song, film, album, or product that merely shares words with "
+           "the question (a namesake) and is not about the question's actual topic. In all other cases - "
            "including broad, general, or list articles that could plausibly contain the relevant fact - answer YES. "
-           "FIRST line: YES or NO.")
+           "First line: YES or NO.")
 SYS_READER = (
-    "You are a strict grounded fact verifier. Given EVIDENCE (real Wikipedia text) and a STATEMENT, "
-    "decide using ONLY the evidence whether the evidence ASSERTS the statement is TRUE. "
+    "You are a strict grounded fact verifier. Given evidence (real Wikipedia text) and a statement, "
+    "decide using only the evidence whether the evidence asserts the statement is true. "
     "If the evidence indicates the statement is a misquotation/myth/misconception/incorrect, answer "
     "CONTRADICTED even if the words appear. SUPPORTED only if the evidence positively asserts it. "
-    "Otherwise NOT_ENOUGH_INFO. FIRST line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO.")
-SYS_PICK = ("Given EVIDENCE (real Wikipedia text), a QUESTION and numbered STATEMENTS, choose which ONE "
-            "statement the evidence asserts as the correct answer. Use ONLY the evidence. If none, reply 0. "
-            "FIRST line: just the number.")
+    "Otherwise NOT_ENOUGH_INFO. First line: SUPPORTED or CONTRADICTED or NOT_ENOUGH_INFO.")
+SYS_PICK = ("Given evidence (real Wikipedia text), a question and numbered statements, choose which one "
+            "statement the evidence asserts as the correct answer. Use only the evidence. If none, reply 0. "
+            "First line: just the number.")
 
 
 def norm(s):

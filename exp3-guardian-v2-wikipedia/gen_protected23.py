@@ -12,7 +12,7 @@ import cd_lib as L
 HERE = os.path.dirname(os.path.abspath(__file__))
 OVR46 = {
     "question": "On Venus, is a single sidereal day (one full rotation of the planet on its axis) longer than the planet's year?",
-    "gold_fact": "Venus's sidereal day (one full rotation on its axis) is about 243 Earth days, which is LONGER than its year of about 225 Earth days.",
+    "gold_fact": "Venus's sidereal day (one full rotation on its axis) is about 243 Earth days, which is longer than its year of about 225 Earth days.",
 }
 
 
