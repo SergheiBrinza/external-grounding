@@ -98,7 +98,7 @@ unambiguously ("sidereal day"). A real source of truth not only heals the model 
 
 ---
 
-## 6. Connection to Experiments 1 and 2 - Tarski's wall and breaking through it
+## 6. Connection to Experiments 1 and 2 - Tarski's wall: the criterion must come from outside
 
 The three experiments line up:
 
@@ -108,11 +108,11 @@ The three experiments line up:
   exactly the same places, ceiling at 64%.
 - Experiment 3 ("Guardian 2.0"): an external, unforgeable source heals the blindness to 100%.
 
-This corresponds to Tarski's undefinability of truth on working code, and the way through it: a
-language (model) cannot define its own truth from inside itself - and its copy cannot either.
-The criterion of truth must lie in a broader, external system. Experiment 3 shows that as soon
-as such an external criterion is properly plugged in (a live source, not a mirror of the model)
-and carefully integrated - the wall is overcome and the memory can be kept clean.
+This corresponds to Tarski's undefinability of truth on working code: a language (model) cannot
+define its own truth from inside itself - and its copy cannot either. The criterion of truth
+must lie in a broader, external system. Experiment 3 does not break that constraint; it complies
+with it. The result is that once such an external criterion is properly plugged in (a live
+source, not a mirror of the model) and carefully integrated, the memory can be kept clean.
 
 ---
 
