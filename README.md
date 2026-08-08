@@ -98,4 +98,4 @@ Citation entry to be added before publication.
 
 ## License
 
-See [LICENSE](LICENSE) — MIT.
+See [LICENSE](LICENSE) — MIT. MIT covers the code and our results only: the four cached files `wiki_passages.json`, `wiki_evidence2.json`, `wiki_chunks22.json` and `wiki_chunks23.json` in `exp3-guardian-v2-wikipedia/` carry verbatim English Wikipedia text and remain CC BY-SA 4.0 — see [DATA.md](DATA.md).
