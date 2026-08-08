@@ -1,5 +1,7 @@
 # External Grounding — defending an LLM's correction notebook from polluted memory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21845022.svg)](https://doi.org/10.5281/zenodo.21845022)
+
 Part 2 of 3 of the Second Loop project.
 
 ## What this repo contains
