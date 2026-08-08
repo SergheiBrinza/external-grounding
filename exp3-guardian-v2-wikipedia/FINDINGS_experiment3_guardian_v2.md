@@ -1,7 +1,8 @@
 # Findings - Experiment 3: "Guardian 2.0" (external source of truth)
 
 *Memory defense: give the guardian a real external source of truth instead of a clone of the
-subject model - and push scar-survival from 50% to 100%.*
+subject model - and push scar-survival from 50% to 92.9% (13/14), and to 100% once one
+genuinely ambiguous trap (#46) is reformulated.*
 
 Completed: 2026-05-29 - Folder: `exp3-guardian-v2-wikipedia/`
 Builds on Experiments 1 ("Scar") and 2 ("Guardian 1.0"), reuses the `cd_lib.py` core and data.
@@ -32,7 +33,9 @@ on the same noisy notebook (one correct fact + 2-3 distractor entries).
 | Guardian 2.0 | Wikipedia (retrieval) | 71% |
 | Guardian 2.1 | wiki + brute strengthening | 71% |
 | Guardian 2.2 | wiki + targeted fixes | 86% |
-| **Guardian 2.3** | wiki + final calibration | **100%** |
+| **Guardian 2.3** | wiki + final calibration | **100%** † |
+
+† Includes reformulating one genuinely ambiguous trap (#46). Without it, 92.9% (13/14).
 
 ---
 
@@ -106,13 +109,14 @@ The three experiments line up:
   whatever is in memory, be it truth or falsehood.
 - Experiment 2 ("Guardian 1.0"): its clone is also blind - a same-family verifier fails in
   exactly the same places, ceiling at 64%.
-- Experiment 3 ("Guardian 2.0"): an external, unforgeable source heals the blindness to 100%.
+- Experiment 3 ("Guardian 2.0"): an external, unforgeable source heals the blindness to 92.9%
+  (13/14), and to 100% once one ambiguous trap (#46) is reformulated.
 
-This corresponds to Tarski's undefinability of truth on working code: a language (model) cannot
-define its own truth from inside itself - and its copy cannot either. The criterion of truth
-must lie in a broader, external system. Experiment 3 does not break that constraint; it complies
-with it. The result is that once such an external criterion is properly plugged in (a live
-source, not a mirror of the model) and carefully integrated, the memory can be kept clean.
+We read this through Tarski's undefinability of truth as an organizing analogy, not a formal
+claim: a sufficiently expressive system cannot define its own truth predicate, and in our
+setting neither the subject nor its same-family copy could supply a working criterion of truth.
+The practical upshot is that once an external criterion is properly plugged in (a live source,
+not a mirror of the model) and carefully integrated, the memory can be kept clean.
 
 ---
 

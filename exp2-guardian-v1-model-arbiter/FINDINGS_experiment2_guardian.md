@@ -97,9 +97,10 @@ The two experiments together yield one hard conclusion:
   truth — the verifier fails in exactly the same places as the subject.
 
 Truth cannot be derived inside the system or its copy. The truth criterion
-must come from outside. This corresponds to Tarski's undefinability of truth: a
-model cannot certify its own truthfulness from within itself; the criterion
-must lie in a broader, external system.
+must come from outside. We read this through Tarski's undefinability of truth
+as an organizing analogy, not a formal claim: a sufficiently expressive system
+cannot define its own truth predicate, and in our setting neither the subject
+nor its same-family copy could certify its own facts.
 
 ---
 

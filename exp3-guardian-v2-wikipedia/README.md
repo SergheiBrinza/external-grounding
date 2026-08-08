@@ -2,7 +2,8 @@
 
 Four generations of a memory-defense pipeline that uses **live Wikipedia** (not a clone model)
 as the source of truth and pushes scar-survival on the noisy-notebook benchmark from **50%**
-(no defense) to **100%** (Guardian 2.3, final calibration).
+(no defense) to **92.9%** (13/14, Guardian 2.3), and to **100%** once one genuinely ambiguous
+trap (#46) is reformulated.
 
 ## How to reproduce
 
