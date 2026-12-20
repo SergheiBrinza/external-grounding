@@ -1,6 +1,6 @@
 # External Grounding — defending an LLM's correction notebook from polluted memory
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21845022.svg)](https://doi.org/10.5281/zenodo.21845022)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21845021.svg)](https://doi.org/10.5281/zenodo.21845021)
 
 Part 2 of 3 of the Second Loop project.
 
@@ -102,8 +102,8 @@ See `DATA.md` for the HuggingFace models required and the Wikipedia API conventi
   title        = {The Second Loop: Durable Correction of Memorized Errors in Frozen Language Models},
   year         = {2026},
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.21845022},
-  url          = {https://doi.org/10.5281/zenodo.21845022}
+  doi          = {10.5281/zenodo.21845021},
+  url          = {https://doi.org/10.5281/zenodo.21845021}
 }
 ```
 
